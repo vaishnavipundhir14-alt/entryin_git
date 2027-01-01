@@ -1,61 +1,71 @@
-/* Block Example */
+/* Reset */
 
-header {
-    display: block;
-    background: lightgray;
-    padding: 10px;
-    text-align: center;
-}
-
-
-/* Inline Example */
-
-header span {
-    display: inline;
-    color: red;
-}
-
-
-/* Inline-block Navigation */
-
-.inline-block-menu ul {
-    list-style: none;
+* {
+    margin: 0;
     padding: 0;
-}
-
-.inline-block-menu li {
-    display: inline-block;
-    margin-right: 10px;
-}
-
-.inline-block-menu a {
-    text-decoration: none;
-    padding: 5px;
-    background: lightblue;
+    box-sizing: border-box;
 }
 
 
-/* Float Navigation */
+/* Navbar Styling */
 
-.float-menu ul {
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    color: white;
+    padding: 15px 20px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
     list-style: none;
-    padding: 0;
 }
 
-.float-menu li {
-    float: left;
-    margin-right: 10px;
+.nav-links li {
+    margin: 0 15px;
 }
 
-.float-menu a {
+.nav-links a {
     text-decoration: none;
-    padding: 5px;
-    background: lightgreen;
+    color: rgb(171, 54, 15);
+    font-size: 1rem;
+}
+
+.actions a {
+    margin-left: 15px;
+    color: rgb(159, 50, 28);
+    text-decoration: none;
+    font-weight: bold;
 }
 
 
-/* Clear Example */
+/* Responsive Design */
 
-.clear {
-    clear: both;
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        /* Hide menu on smaller screens */
+    }
+    .actions {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nav-links a {
+        font-size: 0.9rem;
+    }
+}
+
+@media (min-width: 1025px) {
+    .nav-links a {
+        font-size: 1rem;
+    }
 }
