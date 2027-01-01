@@ -2,28 +2,39 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Product Page - Simple</title>
+    <meta charset="UTF-8">
+    <title>Simple Navigation Menu</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header class="site-header">
-        <h1>ShopEasy</h1>
+
+    <!-- Block Example -->
+    <header>
+        My <span>Website</span> Navigation
     </header>
 
-    <main class="container">
-        <section class="product-card">
-            <img class="product-image" src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQVoMeCdFL7BURZaFbN9ewI3EBBYwfv8mEgN9oe2q4aE4N9FhkIRZp4Zv93d8y1ruQ8z9Mae6LyY-szx5P3S9cY3JWCs3BRY4zUTLNViiGA_Og7L_7CjojtIc75SkUwA5ItQ5Ng5xg&usqp=CAc" alt="Product">
-            <h2 class="product-title">Classic Cotton T-Shirt</h2>
-            <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
-            <div class="price-row">
-                <span class="price">₹799</span>
-                <span class="old-price">₹1,199</span>
-            </div>
-            <button class="add-cart">Add to Cart</button>
-        </section>
-    </main>
+    <!-- Inline-block Example -->
+    <nav class="inline-block-menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Float + Clear Example -->
+    <nav class="float-menu">
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">Messages</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
+        <div class="clear"></div>
+    </nav>
+
 </body>
 
 </html>
