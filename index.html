@@ -1,33 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>E-commerce Navbar</title>
+    <title>Sunrise Hotel Booking</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="logo">ShopEase</div>
-        <ul class="nav-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Products</a></li>
-            <li><a href="#">Categories</a></li>
-            <li><a href="#">Deals</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-        <div class="actions">
-            <a href="#">Cart 🛒</a>
-            <a href="#">Login</a>
-        </div>
-    </nav>
-    <section>
-        <h1>Welcome to ShopEase!</h1>
-        <p>Your one-stop destination for all shopping needs.</p>
-    </section>
-</body>
 
+    <main class="booking-card">00
+        <header>
+            <h1>Sunrise Hotel</h1>
+            <p>Room Booking Form</p>
+        </header>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Guest Details</legend>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="pin">PIN Code</label>
+                        <input type="text" id="pin" name="pin"
+                               pattern="[0-9]{6}" maxlength="6"
+                               inputmode="numeric"
+                               placeholder="Enter 6-digit PIN" required>
+                        <small>PIN code must contain 6 digits.</small>
+                    </div>
+
+                    <div class="field">
+                        <label for="guests">Number of Guests</label>
+                        <input type="number" id="guests" name="guests"
+                               min="1" max="6" placeholder="1–6" required>
+                        <small>Choose between 1 and 6 guests.</small>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Stay Details</legend>
+
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin"
+                               name="checkin" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout"
+                               name="checkout" required>
+                    </div>
+                </div>
+
+                <div class="field room-field">
+                    <label for="room">Room Type</label>
+                    <select id="room" name="room" required>
+                        <option value="">Select a room</option>
+                        <option value="single">Single Room</option>
+                        <option value="double">Double Room</option>
+                        <option value="deluxe">Deluxe Room</option>
+                        <option value="suite">Luxury Suite</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <div class="buttons">
+                <button type="submit" class="book">Book Now</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+
+        </form>
+    </main>
+
+</body>
 </html>
