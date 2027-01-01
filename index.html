@@ -1,70 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <title>Student Registration Form</title>
+    <meta charset="utf-8" />
+    <title>Product Page - Simple</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <center>
-        <h1 align="center">Student Registration Form</h1>
-        <hr>
+    <header class="site-header">
+        <h1>ShopEasy</h1>
+    </header>
 
-        <form method="post" action="submit.html">
-            <br>
-            <div>
-                <label>Full Name: </label>
-                <input type="text" name="fullname" placeholder="Enter your full name" required>
+    <main class="container">
+        <section class="product-card">
+            <img class="product-image" src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQVoMeCdFL7BURZaFbN9ewI3EBBYwfv8mEgN9oe2q4aE4N9FhkIRZp4Zv93d8y1ruQ8z9Mae6LyY-szx5P3S9cY3JWCs3BRY4zUTLNViiGA_Og7L_7CjojtIc75SkUwA5ItQ5Ng5xg&usqp=CAc" alt="Product">
+            <h2 class="product-title">Classic Cotton T-Shirt</h2>
+            <p class="product-desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+            <div class="price-row">
+                <span class="price">₹799</span>
+                <span class="old-price">₹1,199</span>
             </div>
-            <br>
-
-            <div>
-                <label>Email: </label>
-                <input type="email" name="email" placeholder="Enter valid email address" required>
-            </div>
-            <br>
-            <div>
-                <label>Password: </label>
-                <input type="password" name="password" placeholder="Enter password" required>
-            </div>
-            <br>
-            <div>
-                <label>Gender: </label>
-                <input type="radio" name="gender" value="male" required> Male
-                <input type="radio" name="gender" value="female"> Female
-                <input type="radio" name="gender" value="other"> other
-            </div>
-            <br>
-            <div>
-                <label>Course: </label>
-                <select name="course" required>
-                    <option value="">-- Select Course --</option>
-                    <option value="btech">B.Tech</option>
-                    <option value="bca">BCA</option>
-                <option value="mba">MBA</option>
-                <option value="mca">MCA</option>
-            </select>
-            </div>
-            <br>
-            <div>
-                <label>Contact No: </label>
-                <input type="tel" name="contact" placeholder="Enter phone number" required>
-            </div>
-            <br>
-            <div>
-                <label>Address: </label><br>
-                <textarea name="address" rows="4" cols="40" placeholder="Enter your address" required></textarea>
-            </div>
-            <br>
-            <div>
-                <input type="submit" value="Register">
-                <input type="reset" value="Clear">
-            </div>
-        </form>
-
-        <hr>
-        <div align="center">&copy; 2026 Student Registration Portal</div>
-    </center>
+            <button class="add-cart">Add to Cart</button>
+        </section>
+    </main>
 </body>
 
 </html>
