@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4efe6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.booking-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 680px;
+  padding: 32px 36px;
+  border-radius: 10px;
+  border-top: 5px solid #a85527;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #4a3728;
+  font-size: 26px;
+  margin-bottom: 24px;
+}
+
+fieldset {
+  border: 1px solid #d5cabd;
+  border-radius: 8px;
+  padding: 18px 20px 22px;
+  margin-bottom: 20px;
+}
+
+legend {
+  color: #6b5344;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 0 8px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #3d312a;
+  margin-bottom: 6px;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1.5px solid #cfc4b7;
+  border-radius: 6px;
+  background-color: #faf8f5;
+  color: #333;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #a85527;
+  background-color: #ffffff;
+}
+
+/* Validation styling matching the screenshot */
+input:valid:not([type="date"]) {
+  border-color: #5b8c5a;
+  background-color: #f4f9f4;
+}
+
+input:invalid {
+  border-color: #c0564b;
+  background-color: #fdf6f5;
+}
+
+.hint {
+  font-size: 11px;
+  color: #8c7b70;
+  margin-top: 4px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+button {
+  padding: 10px 26px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-book {
+  background-color: #a85527;
+  color: #ffffff;
+}
+
+.btn-book:hover {
+  background-color: #8f451e;
+}
+
+.btn-reset {
+  background-color: #e6dfd5;
+  color: #4a3728;
+}
+
+.btn-reset:hover {
+  background-color: #d8cec0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 560px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: span 1;
+  }
+}
+
+/* UTKARSH MANI SINGH 
+ADMISSION NO : 2026B15310067*/
